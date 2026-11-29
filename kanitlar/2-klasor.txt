@@ -1,0 +1,2 @@
+drwxrwxr-x 2 tugba kulup 4096 Kas 29 16:14 /srv/kulup
+kulup:x:1001:tugba
