@@ -1,0 +1,2 @@
+*/5 * * * * /home/tugba/kulup-sunucu/duyuru.sh
+-rwxr-xr-x 1 tugba tugba 552 Kas 29 16:24 duyuru.sh

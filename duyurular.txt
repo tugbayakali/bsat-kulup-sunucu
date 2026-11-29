@@ -1,0 +1,4 @@
+4 Aralık: Siber Güvenlik ve Ağ Temelleri Atölyesi, M5 Blok 102
+11 Aralık: Python ile Otomasyon ve Veri Analizi Semineri
+18 Aralık: Bilişim Kulübü Proje Sunumları ve Tanışma Buluşması
+25 Aralık: Yıl Sonu Linux ve Git Yarışması
