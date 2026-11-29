@@ -1,0 +1,12 @@
+LISTEN   0         128                 0.0.0.0:8051             0.0.0.0:*       
+LISTEN   0         128                    [::]:8051                [::]:*       
+HTTP/1.1 200 OK
+Server: nginx/1.14.0 (Ubuntu)
+Date: Sun, 29 Nov 2026 13:28:45 GMT
+Content-Type: text/html
+Content-Length: 422
+Last-Modified: Sun, 29 Nov 2026 13:25:45 GMT
+Connection: keep-alive
+ETag: "6b0c27d9-1a6"
+Accept-Ranges: bytes
+
